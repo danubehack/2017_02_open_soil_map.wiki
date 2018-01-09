@@ -1,4 +1,4 @@
-Welcome to the 2017_02_open_soil_map wiki!
+Welcome to the Open soil map project wiki!
 
 **Team:**
 Jakub Kočica, Boris Kružliak
