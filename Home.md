@@ -15,7 +15,7 @@ Project built on top of Soil structure / quality data (Bonitované pôdnoekologi
 **Additional info: **
 * [Presentation](http://danubehack_2017.ozpronatur.sk/outcomes/projects/02_open_soil_map.pdf)
 * [OGC View service API](http://195.210.29.101:8080/geoserver/optivia/wms?service=WMS&version=1.1.0&request=GetMap&layers=optivia:bpej&styles=&bbox=16.8042144775391,47.7217597961426,22.5942859649658,49.623119354248&width=768&height=330&srs=EPSG:4326&format=application/openlayers#toggle)
-* [Web map app](TBD)
+* [Web map app](http://soil_map.optivia.sk/#8/48.595/19.221)
 
 
 
